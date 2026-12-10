@@ -1,3 +1,3 @@
 ##users:
-# uid | hwid | key | active | name | created | last seen | devices | times
-0 | 028B-6A73-0E1F-2BD8 | GRINCH-0000-7F3A | 1 | owner | 2026-12-10T02:21:41Z | 2026-12-10T02:30:00Z | 1 | 1
+# uid | hwid | license | active | name | created | last seen | devices | times | invited by | expires
+0 | 028B-6A73-0E1F-2BD8 | Amber7-BISON42-cobalt9-Dune3-EMBER8-falcon5-GLIDE2-harbor6-Ivory4-JOLT7-kite1-LUNAR9 | 1 | owner | 2026-12-10T02:21:41Z | 2026-12-10T02:30:00Z | 1 | 1 | owner |
